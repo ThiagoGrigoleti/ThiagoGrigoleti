@@ -1,4 +1,4 @@
-<p align="center"> Greetings, I'm Thiago, a Software Developer proficient in Java Spring Backend and moderately skilled in C#.<br><br>
+<p align="center"> Greetings, I'm Thiago, a Software Developer proficient in Java Spring Backend.<br><br>
 <div align="center" style="margin-bottom:5px"> 
 My Skills:
 <p align="center">
