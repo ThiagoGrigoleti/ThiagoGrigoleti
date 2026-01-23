@@ -15,7 +15,7 @@ Featured Projects
 Contact me:
 </div>
 <p align="center">
-<a href="https://www.linkedin.com/in/thiago-grigoleti/">
+<a href="https://www.linkedin.com/in/thiago-grigoleti-/">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 <a href="mailto:thiagogrigoleti2003@gmail.com">
