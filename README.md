@@ -1,24 +1,18 @@
-<p align="center"> Greetings, I'm Thiago, a Software Developer proficient in Java Spring Backend.<br><br>
-<div align="center" style="margin-bottom:5px"> 
-My Skills:
-<p align="center">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=java,cs,spring,hibernate,postgres,docker,kubernetes,redis,git,linux" />
-</a>
-</p>
-<div align="center" style="margin-bottom:10px">
-</div>
-Featured Projects
-<p align="center">
-<b><a href="#">iso-payment-gateway</a></b>: A robust backend service for payment processing, built with Java and Spring Boot.<br>
-</p> 
-Contact me:
-</div>
-<p align="center">
-<a href="https://www.linkedin.com/in/thiago-grigoleti-/">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-<a href="mailto:thiagogrigoleti2003@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-</p>
+# Thiago Grigoleti
+
+**Backend Developer & Automation Specialist** · PHP · REST APIs · SQL · n8n
+
+Based in Brazil and available for remote freelance work. I have over two years of experience, including internships in Java backend development and recent work maintaining a PHP/MySQL ERP. I take on focused bug fixes, API integrations and n8n workflows. Fluent in German and English.
+
+**Backend-Entwickler & Automatisierungsspezialist** · PHP · REST-APIs · SQL · n8n
+
+Ich arbeite remote aus Brasilien und bin ab sofort für freiberufliche Aufträge verfügbar. Ich bringe über zwei Jahre Berufserfahrung mit, darunter Praktika in der Java-Backend-Entwicklung und zuletzt die Wartung und Weiterentwicklung eines PHP-/MySQL-ERP-Systems. Ich übernehme gezielte Fehlerkorrekturen, API-Integrationen und n8n-Workflows. Deutsch und Englisch fließend.
+
+[Portfolio auf Deutsch](https://thiago-grigoleti-backend.thiagogrigoleti2003.chatgpt.site/?lang=de) · [Portfolio in English](https://thiago-grigoleti-backend.thiagogrigoleti2003.chatgpt.site/?lang=en)
+
+## Selected projects
+
+- **SOLARA** — Personal n8n demo for validating, scoring and routing inbound leads. An interactive walkthrough is available in the portfolio.
+- **[ISO Payment Gateway](https://github.com/ThiagoGrigoleti/iso-payment-gateway)** — Java 17 and Spring Boot project bridging REST/JSON and ISO 8583.
+
+[LinkedIn](https://www.linkedin.com/in/thiago-grigoleti-/) · [Email](mailto:thiagogrigoleti2003@gmail.com)
